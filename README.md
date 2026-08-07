@@ -1,0 +1,1 @@
+open file explorer or file Manager tap to extract it only for phones only for Android system installer for APK might required it but if you have one already just to install it if the Google Play pop up just to scan and install
